@@ -16,7 +16,7 @@ const LoginForm = () => {
     };
 
     return (
-    <div style={{ marginBottom: "20px" }}>
+    <div className="login-container" style={{ marginBottom: "20px" }}>
         <h2>Login</h2>
         <form onSubmit={handleSubmit}>
         <input
@@ -31,7 +31,7 @@ const LoginForm = () => {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
         /><br />
-        <button type="submit">Login</button>
+        <button className="btnn" type="submit">Login</button>
         </form>
         {err && <p style={{ color: "red" }}>{err}</p>}
     </div>

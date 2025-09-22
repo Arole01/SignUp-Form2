@@ -13,7 +13,7 @@ const UserProfile = () => {
         <h2>Welcome, {user.names} 👋</h2>
         <p>Email: {user.email}</p>
         <p>Phone: {user.phoneNumber}</p>
-    <button onClick={logout}>Logout</button>
+    <button className="btn" onClick={logout}>Logout</button>
     </div>
 );
 };

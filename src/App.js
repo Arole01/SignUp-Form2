@@ -3,6 +3,7 @@ import { AppProvider } from "./AppContext"; // adjust path
 import Signup from "./Signup"
 import Login from "./Login";
 import User from "./User";
+import './App.css'
 
 function App() {
   return (
