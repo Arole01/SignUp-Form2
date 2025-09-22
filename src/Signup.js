@@ -45,7 +45,7 @@ const SignupForm = () => {
             value={phoneNumber}
             onChange={(e) => setPhoneNumber(e.target.value)}
         /><br />
-        <button type="submit">Signup</button>
+        <button className="btnn" type="submit">Signup</button>
         </form>
         {err && <p style={{ color: "red" }}>{err}</p>}
     </div>

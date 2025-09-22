@@ -12,11 +12,13 @@ input{
 }
 
 .btn {
-  /* padding-left: 20px; */
+  position: relative;
+      top: 5px;    
+      left: 20px;
 }
 
 .btnn{
   position: relative;
-       top: 10px;    /* Moves down 10px */
+      top: 10px;    
       left: 20px;
 }
